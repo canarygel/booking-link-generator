@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Booking Link Generator</title>
+  <style>
+    body { font-family: Arial; padding: 40px; max-width: 700px; margin: auto; }
+    input, textarea { width: 100%; padding: 10px; margin-top: 10px; }
+    button { margin-top: 10px; padding: 10px 20px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h2>Booking Template Generator</h2>
+
+  <label>Paste Base URL:</label>
+  <input type="text" id="baseUrl" placeholder="Enter base URL here..." />
+
+  <button onclick="generateLink()">Generate Template</button>
+
+  <h3>Template Output:</h3>
+  <textarea id="output" rows="4" readonly></textarea>
+
+  <script src="script.js"></script>
+</body>
+</html>
